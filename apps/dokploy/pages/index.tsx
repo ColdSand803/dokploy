@@ -47,7 +47,7 @@ import { useWhitelabelingPublic } from "@/utils/hooks/use-whitelabeling";
 import { useTranslation } from "@/lib/i18n";
 
 const LoginSchema = z.object({
-	email: z.string().email(),
+	email: z.string().trim().email(),
 	password: z.string().min(8),
 });
 
